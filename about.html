@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food</title>
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Foodies</div>
+    <nav class="nav-links" id="myLinks">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="offers.html">Offers</a>
+      <a class="active" href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button class="cart-btn"><a href="#">Cart <i class="fa fa-shopping-cart" aria-hidden="true"></i> </a></button>
+
+    </nav>
+    <!-- <a href="javascript:void(0);" class="icon"> -->
+    <label onclick="myFunction()" for="menu-toggle" class="menu-icon"> <i class="fa fa-bars"></i> </label>
+    <!-- </a> -->
+  </header>
+
+  <!-- About Section -->
+  <section class="about-section">
+
+    <h1>About Foodies</h1>
+
+    <div class="about-container">
+
+      <div class="about-data">
+        <h2>👩‍🍳 Our Story</h2>
+        <p>
+          Foodies was started with a simple dream – to serve delicious,
+          fresh and affordable food to everyone. From mouth-watering cakes
+          to cheesy pizzas, juicy burgers and healthy salads,
+          we prepare everything with love and quality ingredients.
+        </p>
+
+        <h2>🎯 Our Mission</h2>
+        <p>
+          Our mission is to provide high-quality food with great taste
+          and excellent customer service. We believe food is not just
+          about eating – it's about enjoying every bite.
+        </p>
+
+        <h2>💛 Why Choose Us?</h2>
+        <ul>
+          <li>✔ Fresh & Quality Ingredients</li>
+          <li>✔ Affordable Prices</li>
+          <li>✔ Special Combo Offers</li>
+          <li>✔ Fast Service</li>
+        </ul>
+      </div>
+
+      <div class="about-image">
+        <img src="images/restaurant.jpg" alt="Restaurant Image">
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <!-- Contact -->
+      <div class="footer-col footer-icons">
+        <h3>Contact Us</h3>
+        <p><i class="fa fa-phone-square" aria-hidden="true"></i> (+91) 234-5678</p>
+        <p><i class="fa fa-envelope" aria-hidden="true"></i> email@email.com</p>
+        <p><i class="fa fa-map-marker" aria-hidden="true"></i>ABC building Moshi, Pune</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Offers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div class="footer-col footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#" class="facebook"><i class="fa fa-facebook-square" aria-hidden="true"></i></a>
+          <a href="#" class="twitter"><i class="fa fa-twitter-square" aria-hidden="true"></i></a>
+          <a href="#" class="youtube"><i class="fa fa-youtube-square" aria-hidden="true"></i></a>
+          <a href="#" class="instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Developed by foodie</p>
+    </div>
+  </footer>
+
+  <script>
+    function myFunction() {
+      var x = document.getElementById("myLinks");
+      if (x.style.display === "flex") {
+        x.style.display = "none";
+      } else {
+        x.style.display = "flex";
+      }
+    }
+  </script>
+</body>
+
+</html>
